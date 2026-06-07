@@ -10,33 +10,33 @@
     --fonte2: 'Passion One', cursive;
     --fonte3: 'Sriracha', cursive;
 }
-body{
-    margin: 0;
-    padding: 0;
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+html, body{
     min-height: 100vh;
     overflow-x: hidden;
+    background-color: darkgray;
+    font-family: var(--fonte1);
 }
 header {
     background-color: black;
-    height: 300px;
-    padding: 40px 0px 0px 0px;
+    text-align: center;
+    color: white;
+    
 }
 
 header h1 {
+    padding-top: 50px;
+    font-variant: small-caps;
     font-family: var(--fonte2);
-    font-size: 6em;
-    color: white;
-    text-align: center;
-    margin-top: -10px;
-    
+    font-size: 10vw;
 }
 
 header h2 {
-    font-family: var(--fonte1);
-    text-align: center;
-    color: rgb(182, 179, 179);
-    margin-top: -30px;
-    
+    padding-bottom: 50px;  
 }
 
 header h2 a {
@@ -54,7 +54,7 @@ header h2 a:hover {
     padding-bottom: 10vh;
     line-height: 2em;
     padding-left: 30px;
-    font-size: 3.5vw;
+    font-size: 3vw;
 }
 
 section > p {
